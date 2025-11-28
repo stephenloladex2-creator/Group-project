@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* header */
+header{
+    display: flex;
+    width: 85%;
+    margin: 0 auto;
+    justify-content: space-between;
+    padding: 70px 0;
+}
+.headnav ul{
+    display: flex;
+    gap: 30px;
+    color: white;
+}
+.headnav li{
+    list-style: none;
+}
+.hero{
+    height: 100vh;
+    background: linear-gradient(
+        110deg,
+        #4B4AEF 65%,
+        transparent 35%
+    )
+    
+}
+#fabars{
+    display: none;
+}
+/* herosection */
+.allhero{
+    display: flex;
+    justify-content: space-around;
+    padding: 80px 0;
+    width: 85%;
+    margin: 0 auto;
+    flex-direction: row;
+}
+.img1{
+    width: 200px;
+}
+.img2{
+    width: 260px;
+}
+.img3{
+    width: 250px;
+}
+.img4{
+    width: 120px;
+}
+.heroend{
+    display: flex;
+    flex-direction: column;
+}
+.heroright{
+    box-sizing: border-box;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    /* padding: 0 200px; */
+    flex-wrap: wrap;
+}
+.heroleft{
+    width: 100%;
+    align-items: center;
+    padding: 10px;
+}
+.hp{
+    background-color: white;
+    border-radius: 5px;
+    padding: 5px;
+    width: 200px;
+    margin-top: -30px;
+}
+.heroleft h2{
+    font-size: 40px;
+    width: 350px;
+    padding: 20px 0 35px 0;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.heroleft div {
+    margin: 15px 0;
+}
+.pp{
+   padding: 10px 0 20px;
+   width: 290px;
+   color: white;
+}
+.get{
+    background-color: #FFCA1D;
+    padding: 7px 18px;
+    border: none;
+    border-radius: 3px;
+}
+.headbutt{
+    width: 180px;
+}
+.headbutt button{
+    padding: 5px;
+    align-items: center;
+}
+.headbu{
+    background-color: white;
+    border: none;
+    margin-right: 10px;
+    width: 55px;
+    border-radius: 5px;
+}
+.headb{
+    width: 80px;
+    background-color: #FFCA1D;
+    border: none;
+    border-radius: 5px;
+    padding: 20px 0;
+}
+.hulu{
+    display: flex;
+    justify-content: space-around;
+    padding: 25px 0;
+    margin-top: 25px;
+    align-items: center;
+}
+.hul img{
+    width: 500px;
+}
+.aline{
+    border-bottom: 3px solid #FFCA1D;
+    width: 30px;
+    margin-bottom: 10px;
+}
+.hulu1{
+    width: 320px;
+}
+.what{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 30px;
+    color: #565656;
+}
+.youdo{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px 0;
+}
+.youdo p{
+    width: 300px;
+    align-items: center;
+    text-align: center;
+    color: #585858;
+}
+.youdo img{
+    width: 50px;
+    
+}
+.can{
+    padding-left: 4px;
+    color: #FFCA1D;
+}
+.youdo h4{
+    color: #2B3377;
+    text-align: center;
+}
+.business{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    gap: 10px;
+}
+.track{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 30px 0;
+}
+.track img{
+    width: 350px;
+}
+.track p{
+    width: 390px;
+}
+.manage{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.manage h3{
+   font-family: Nunito Sans;
+font-weight: 700;
+font-size: 25px;
+line-height: 147%;
+color: #4A4A4A;
+}
+.manage p{
+    font-family: 'Times New Roman', Times, serif;
+    color: #575757;
+}
+/*  */
+.getstart{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.getstart h3{
+   font-family: Nunito Sans;
+font-weight: 700;
+font-size: 25px;
+line-height: 147%;
+color: #4A4A4A;
+}
+.getstart p{
+    font-family: 'Times New Roman', Times, serif;
+}
+.setup{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 30px 0;
+    background-color: #FAFAFF;
+}
+.setup img{
+    width: 350px;
+}
+.setup p{
+    width: 390px;
+    color: #575757;
+}
+.zoom img{
+    width: 600px;
+}
+.zoom{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 0;
+    gap: 30px;
+}
+.zoom p{
+    font-size: 20px;
+    width: 280px;
+    text-align: center;
+    line-height: 147%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #565656;
+}
+@media (max-width: 768px) {
+    header{
+    display: flex;
+    gap: 20px;
+    width: 95%;
+    margin: 0 auto;
+    /* justify-content: space-around; */
+    padding: 70px 0;
+}
+.headnav ul{
+    display: flex;
+    gap: 30px;
+    color: white;
+}
+.headnav li{
+    list-style: none;
+}
+.hero{
+    height: 100vh;
+    background: linear-gradient(
+        110deg,
+        #4B4AEF 65%,
+        transparent 35%
+    )
+    
+}
+}
